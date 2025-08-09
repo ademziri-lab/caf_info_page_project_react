@@ -1,0 +1,133 @@
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  background-color: #0DBEFF;
+  height: 100px;
+  overflow: hidden;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+header > nav {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+header > nav > h1 {
+  margin-top: 35px;
+  margin-left: 15%;
+}
+
+.air {
+  width: 50%;
+  height: 100%;
+  margin-top: -330px;
+}
+
+footer {
+  background-color: #0DBEFF;
+  color: white;
+  padding: 20px 5%;
+  text-align: center;
+  margin-top: 50px;
+}
+
+main {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+main > img {
+  width: 250px;
+  height: 250px;
+  margin-right: 100px;
+  margin-top: 150px;
+  margin-left: 150px;
+}
+
+main > div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-left: 250px;
+  margin-bottom: 50px;
+}
+
+li {
+  margin: 30px 0;
+}
+
+main > div > h2 {
+  margin: 80px 0 5px 0;
+}
+
+/* Responsive tweaks only: */
+@media (max-width: 1024px) {
+  header > nav > h1 {
+    margin-left: 5%; /* less left margin on smaller screens */
+  }
+  main > img {
+    margin-left: 50px;
+    margin-right: 50px;
+    margin-top: 100px;
+    width: 200px;
+    height: 200px;
+  }
+  main > div {
+    margin-left: 100px;
+    margin-bottom: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  main {
+    flex-direction: column; /* stack instead of row */
+  }
+  main > img {
+    margin: 50px auto 20px auto;
+    width: 180px;
+    height: 180px;
+    margin-top: 50px;
+    margin-left: 0;
+    margin-right: 0;
+  }
+  main > div {
+    margin-left: 0;
+    margin-bottom: 30px;
+    padding: 0 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  header {
+    height: auto;
+    padding: 10px 5%;
+  }
+  header > nav > h1 {
+    margin-top: 20px;
+    margin-left: 0;
+    text-align: center;
+  }
+  main > img {
+    width: 150px;
+    height: 150px;
+    margin-top: 20px;
+  }
+  main > div > h2 {
+    margin: 40px 0 5px 0;
+  }
+  li {
+    margin: 15px 0;
+  }
+}
